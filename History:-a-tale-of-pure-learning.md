@@ -1,0 +1,3 @@
+Back in 1995, two young students of telecommunications engineering, were approached by a friendly neighbour who was investing in a startup local courier agent. They were looking for a software to manage their small business and were intimidated by the prices demanded by commercially available solutions.
+
+Our 2 brave engineers-to-be, driven by their enthusiasm, ignorance and foolishness, accepted the challenge as a way to learn and master the C programming language, building the whole application from scratch on their own.
