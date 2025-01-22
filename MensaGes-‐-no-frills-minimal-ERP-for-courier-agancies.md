@@ -6,5 +6,3 @@ Despite those lowly requirements, supports complete management of:
  * Sales
  * Deliveries
  * Invoices (inicluding printing!)
-
-As usual with this kind of projects, changing customer requirements, poor design choices and lack prior developer experience led our brave team to encounter several challenging technical issues, thus allowing them to truly learn many valuable lessons as programmers.
