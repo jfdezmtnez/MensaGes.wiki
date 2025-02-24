@@ -13,5 +13,5 @@ Despite those lowly requirements, supports complete management of:
  * Invoices (including printing!)
 
 # History
-Back in 1995 2 young Telecommunications engineers - under the collective name of Signum Technologies - embarked on the endeavor to create a custom ERP for a local courier agency. [A rough ride and a wonderful learning experience](https://github.com/jfdezmtnez/MensaGes/wiki/History:-a-tale-of-pure-learning).
+Back in 1995 two young Telecommunications engineering students - under the collective name of Signum Technologies - embarked on the endeavor to create a custom ERP for a local courier agency. [A rough ride and a wonderful learning experience](https://github.com/jfdezmtnez/MensaGes/wiki/History:-a-tale-of-pure-learning).
 
